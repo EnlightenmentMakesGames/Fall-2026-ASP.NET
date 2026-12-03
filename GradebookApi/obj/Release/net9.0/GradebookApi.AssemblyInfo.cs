@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GradebookApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7f29c8efcdbb3aa085ff1c0c776ba04a07d86f57")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f5dc2c4a0d2f220bde8afe8282db94a1cb78f1ef")]
 [assembly: System.Reflection.AssemblyProductAttribute("GradebookApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GradebookApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
