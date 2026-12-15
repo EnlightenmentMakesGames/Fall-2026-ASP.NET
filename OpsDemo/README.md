@@ -1,3 +1,5 @@
+README IS INCOMPLETE, MAKE SURE COMMANDS ARE CORRECT AND IMAGES ARE CORRECT
+
 Console logging and program health checker. 
 
 Running an empty command:
